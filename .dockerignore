@@ -1,0 +1,9 @@
+# Не копировать в образ при сборке
+.env
+.env.*
+__pycache__/
+*.pyc
+.git/
+scripts/
+Makefile
+*.md
